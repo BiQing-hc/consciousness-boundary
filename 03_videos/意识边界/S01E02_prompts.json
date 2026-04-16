@@ -1,0 +1,380 @@
+{
+  "project": "意识边界",
+  "episode": "S01E02",
+  "title": "深维科技",
+  "total_shots": 35,
+  "aspect_ratios": {
+    "douyin": "9:16",
+    "bilibili": "16:9"
+  },
+  "shots": [
+    {
+      "shot_id": "E02_S01",
+      "duration": "5s",
+      "description": "北京清晨，神经科学研究院外景，灰蒙蒙的天空",
+      "cn": "北京清晨外景，神经科学研究院现代建筑，灰蒙蒙的春天天空，风沙季节氛围，冷色调，科幻都市感，9:16 竖屏",
+      "en": "Beijing morning exterior, Neuro Science Research Institute modern building, hazy spring sky, sandstorm season atmosphere, cold color tone, sci-fi urban feel, 9:16 vertical",
+      "negative": "clear blue sky, sunny, warm lighting, ancient architecture, crowd",
+      "camera": "static wide shot",
+      "mood": "gloomy, anticipatory"
+    },
+    {
+      "shot_id": "E02_S02",
+      "duration": "6s",
+      "description": "林深办公室，白板上画着两条时间线",
+      "cn": "办公室内景，白板上画着两条平行时间线，标注苏雨和深维科技，黑色记号笔字迹，林深背影站在白板前，冷色调办公室，9:16 竖屏",
+      "en": "Office interior, whiteboard with two parallel timelines drawn, labeled 苏雨 and 深维科技，black marker handwriting, Lin Shen back view standing before whiteboard, cold tone office, 9:16 vertical",
+      "negative": "colorful, messy, multiple people, bright lighting, outdoor",
+      "camera": "medium shot, slow push in",
+      "mood": "contemplative, mysterious"
+    },
+    {
+      "shot_id": "E02_S03",
+      "duration": "4s",
+      "description": "周明哲推门进来，手拿公文包",
+      "cn": "58 岁花白头发男性推门进入办公室，手拿棕色公文包，穿着灰色西装，关切表情，办公室门口视角，自然光从门外照入，9:16 竖屏",
+      "en": "58-year-old gray-haired male pushing door entering office, holding brown briefcase, wearing gray suit, concerned expression, office doorway view, natural light from outside, 9:16 vertical",
+      "negative": "young, casual clothes, no briefcase, aggressive posture, dark",
+      "camera": "medium shot, static",
+      "mood": "interruption, serious"
+    },
+    {
+      "shot_id": "E02_S04",
+      "duration": "5s",
+      "description": "白板特写，苏雨和深维科技两条线",
+      "cn": "白板特写，两条黑色时间线，上方标注苏雨 2023-2044，下方标注深维科技 2043-2045，两条线在 2044 年 3 月交汇，红色圆圈标记，9:16 竖屏",
+      "en": "Whiteboard close-up, two black timeline lines, top labeled 苏雨 2023-2044, bottom labeled 深维科技 2043-2045, lines intersect at March 2044, red circle marker, 9:16 vertical",
+      "negative": "colorful, messy handwriting, no intersection, blurred text",
+      "camera": "close-up, horizontal pan",
+      "mood": "revelation, connection"
+    },
+    {
+      "shot_id": "E02_S05",
+      "duration": "8s",
+      "description": "周明哲从公文包拿出文件夹，表情严肃",
+      "cn": "年长男性从棕色公文包拿出灰色文件夹，双手递给对方，表情严肃凝重，办公室桌面背景，文件堆积，低照度环境，9:16 竖屏",
+      "en": "Elderly male taking gray folder from brown briefcase, handing over with both hands, serious solemn expression, office desk background, papers piled, low light environment, 9:16 vertical",
+      "negative": "smiling, casual, bright lighting, empty desk, one hand",
+      "camera": "medium close-up, static",
+      "mood": "gravity, secret revealed"
+    },
+    {
+      "shot_id": "E02_S06",
+      "duration": "6s",
+      "description": "林深打开文件夹，手开始颤抖",
+      "cn": "男性手部特写，打开灰色文件夹，手指微微颤抖，纸张翻动，办公室桌面背景，低照度，细节清晰，9:16 竖屏",
+      "en": "Male hand close-up, opening gray folder, fingers trembling slightly, pages turning, office desk background, low light, clear details, 9:16 vertical",
+      "negative": "steady hand, bright lighting, no papers, outdoor, multiple hands",
+      "camera": "close-up, micro push in",
+      "mood": "nervous, anticipation"
+    },
+    {
+      "shot_id": "E02_S07",
+      "duration": "5s",
+      "description": "文件夹内容：死亡证明，陈思涵，28 岁，车祸",
+      "cn": "文件特写，死亡证明表格，姓名陈思涵，性别女，年龄 28 岁，死亡日期 2044 年 2 月 10 日，死因车祸，黑色印刷字体，白色纸张，9:16 竖屏",
+      "en": "Document close-up, death certificate form, name 陈思涵，gender female, age 28, death date 2044-02-10, cause car accident, black printed font, white paper, 9:16 vertical",
+      "negative": "handwritten, colorful, blurred text, damaged paper, light background",
+      "camera": "static close-up",
+      "mood": "shocking, dark revelation"
+    },
+    {
+      "shot_id": "E02_S08",
+      "duration": "10s",
+      "description": "周明哲讲述张立伟自杀事件，林深震惊",
+      "cn": "双人对话场景，年长男性讲述，年轻男性听众震惊表情，办公室昏暗环境，窗外灰蒙蒙天空，两人坐在办公桌两侧，电影级布光，9:16 竖屏",
+      "en": "Two-person dialogue scene, elderly male speaking, young male listener shocked expression, office dim environment, hazy sky outside window, two people sitting at desk sides, cinematic lighting, 9:16 vertical",
+      "negative": "bright lighting, smiling, outdoor, multiple people, casual posture",
+      "camera": "two-shot, slow pan between speakers",
+      "mood": "disturbing, grave news"
+    },
+    {
+      "shot_id": "E02_S09",
+      "duration": "8s",
+      "description": "周明哲拿出黑色卡片，莫比乌斯环 logo",
+      "cn": "手部特写，递出一张黑色卡片，卡片上有银色莫比乌斯环标志，深维科技媒体通行证，办公室桌面背景，低照度，9:16 竖屏",
+      "en": "Hand close-up, handing over a black card, silver Mobius strip logo on card, DeepDimension Tech media pass, office desk background, low light, 9:16 vertical",
+      "negative": "white card, colorful, no logo, bright lighting, outdoor",
+      "camera": "close-up, static",
+      "mood": "invitation, turning point"
+    },
+    {
+      "shot_id": "E02_S10",
+      "duration": "6s",
+      "description": "卡片特写，银色莫比乌斯环在灯光下反光",
+      "cn": "黑色卡片极端特写，银色莫比乌斯环标志在灯光下闪烁反光，金属质感，无限循环符号，卡片纹理清晰，9:16 竖屏",
+      "en": "Black card extreme close-up, silver Mobius strip logo gleaming under light, metallic texture, infinity symbol, card texture clear, 9:16 vertical",
+      "negative": "matte finish, no reflection, colorful, plastic look, blurred",
+      "camera": "extreme close-up, slow push in",
+      "mood": "ominous, symbolic"
+    },
+    {
+      "shot_id": "E02_S11",
+      "duration": "10s",
+      "description": "周明哲讲述女儿的故事，声音低沉",
+      "cn": "58 岁男性近景，讲述时眼眶湿润，声音低沉，办公室昏暗环境，窗外灰色天空，情感流露，电影级特写布光，9:16 竖屏",
+      "en": "58-year-old male close-up, eyes moist while speaking, voice low, office dim environment, gray sky outside window, emotional expression, cinematic close-up lighting, 9:16 vertical",
+      "negative": "smiling, bright lighting, outdoor, casual, multiple people",
+      "camera": "close-up, static",
+      "mood": "personal, bittersweet"
+    },
+    {
+      "shot_id": "E02_S12",
+      "duration": "8s",
+      "description": "周明哲离开，门轻轻关上，林深独自站立",
+      "cn": "办公室门口视角，年长男性背影离开，门缓缓关上，年轻男性独自站在室内，光线从门缝逐渐消失，孤独氛围，9:16 竖屏",
+      "en": "Office doorway view, elderly male back view leaving, door closing slowly, young male standing alone inside, light fading through door crack, lonely atmosphere, 9:16 vertical",
+      "negative": "multiple people, bright lighting, door open, outdoor, smiling",
+      "camera": "medium shot, pull back",
+      "mood": "isolation, determination"
+    },
+    {
+      "shot_id": "E02_S13",
+      "duration": "6s",
+      "description": "3 月 18 日下午，深维科技大楼外景",
+      "cn": "深维科技总部大楼外景，现代摩天大楼，玻璃幕墙反射天空，大楼顶部有公司 logo，北京城市背景，下午阳光，仰拍视角，9:16 竖屏",
+      "en": "DeepDimension Tech headquarters exterior, modern skyscraper, glass facade reflecting sky, company logo on top, Beijing city background, afternoon sun, low angle shot, 9:16 vertical",
+      "negative": "old building, night, no logo, horizontal view, ancient architecture",
+      "camera": "wide shot, tilt up",
+      "mood": "imposing, corporate power"
+    },
+    {
+      "shot_id": "E02_S14",
+      "duration": "8s",
+      "description": "发布会现场，环形大厅，300 人坐满",
+      "cn": "环形发布会大厅全景，300 人坐满观众席，舞台在中央，巨大全息屏幕悬浮，现代科技感设计，冷色调灯光，9:16 竖屏",
+      "en": "Circular conference hall panorama, 300 people filling audience seats, stage in center, huge holographic screen floating, modern tech design, cold tone lighting, 9:16 vertical",
+      "negative": "empty seats, outdoor, small room, warm lighting, old style",
+      "camera": "panoramic shot, slow horizontal pan",
+      "mood": "grand, anticipatory"
+    },
+    {
+      "shot_id": "E02_S15",
+      "duration": "5s",
+      "description": "观众席特写，穿黑色西装别徽章的人",
+      "cn": "观众席中景，一群人穿着统一黑色西装，胸前别着银色莫比乌斯环徽章，神秘组织感，冷色调，发布会现场背景，9:16 竖屏",
+      "en": "Audience medium shot, group of people wearing uniform black suits, silver Mobius strip badges on chest, mysterious organization feel, cold tone, conference hall background, 9:16 vertical",
+      "negative": "casual clothes, colorful, no badges, warm lighting, outdoor",
+      "camera": "medium shot, static",
+      "mood": "mysterious, uniform"
+    },
+    {
+      "shot_id": "E02_S16",
+      "duration": "6s",
+      "description": "顾言走上舞台，黑色西装，眼神锐利",
+      "cn": "40 岁男性走上舞台，黑色剪裁西装，头发一丝不苟，眼神锐利带狂热，聚光灯照射，舞台背景，自信步伐，9:16 竖屏",
+      "en": "40-year-old male walking onto stage, black tailored suit, hair perfectly groomed, sharp eyes with fanaticism, spotlight shining, stage background, confident stride, 9:16 vertical",
+      "negative": "casual clothes, messy hair, weak eyes, multiple people, outdoor",
+      "camera": "medium shot, follow subject",
+      "mood": "charismatic, intense"
+    },
+    {
+      "shot_id": "E02_S17",
+      "duration": "8s",
+      "description": "全息屏幕，莫比乌斯环分解成光点重组成人形",
+      "cn": "全息投影屏幕特写，银色莫比乌斯环缓慢旋转，分解成无数蓝色光点，光点重新组合形成人类轮廓，科技感动画，深色背景，9:16 竖屏",
+      "en": "Holographic screen close-up, silver Mobius strip rotating slowly, decomposing into countless blue light points, points recombining to form human silhouette, tech animation, dark background, 9:16 vertical",
+      "negative": "static image, colorful, 2D animation, light background, low quality",
+      "camera": "static close-up",
+      "mood": "futuristic, transformative"
+    },
+    {
+      "shot_id": "E02_S18",
+      "duration": "5s",
+      "description": "屏幕显示：双向意识传输白色大字",
+      "cn": "全息屏幕特写，显示白色中文大字双向意识传输，黑色背景，字体简洁现代，科技感 UI 设计，文字微微发光，9:16 竖屏",
+      "en": "Holographic screen close-up, displaying white Chinese characters 双向意识传输 (Bidirectional Consciousness Transfer), black background, font simple modern, tech UI design, text slightly glowing, 9:16 vertical",
+      "negative": "colorful, light background, handwritten, multiple lines, blurred",
+      "camera": "static close-up, micro push in",
+      "mood": "revelation, breakthrough"
+    },
+    {
+      "shot_id": "E02_S19",
+      "duration": "10s",
+      "description": "台下哗然，林深震惊的表情",
+      "cn": "32 岁男性观众特写，震惊表情，眼睛睁大，嘴巴微张，周围观众模糊背景，发布会现场灯光，急推镜头营造冲击感，9:16 竖屏",
+      "en": "32-year-old male audience close-up, shocked expression, eyes wide, mouth slightly open, surrounding audience blurred background, conference hall lighting, quick push in for impact, 9:16 vertical",
+      "negative": "calm, smiling, natural expression, outdoor, multiple focused people",
+      "camera": "close-up, quick push in",
+      "mood": "shocked, disbelief"
+    },
+    {
+      "shot_id": "E02_S20",
+      "duration": "8s",
+      "description": "顾言拍手，舞台后方门缓缓打开",
+      "cn": "舞台上男性拍手动作，身后背景中一扇金属门缓缓打开，液压机械音效视觉化，科技感舞台设计，冷色调灯光，9:16 竖屏",
+      "en": "Male on stage clapping hands, behind him a metal door slowly opening, hydraulic mechanical sound visualized, tech stage design, cold tone lighting, 9:16 vertical",
+      "negative": "no door, fast opening, outdoor, warm lighting, multiple doors",
+      "camera": "medium shot, static",
+      "mood": "anticipation, dramatic"
+    },
+    {
+      "shot_id": "E02_S21",
+      "duration": "8s",
+      "description": "年轻女性走出，白色连衣裙，长发披肩",
+      "cn": "26 岁年轻女性从门中走出，白色连衣裙，黑色长发披肩，面容清秀，眼神迷茫，舞台灯光照射，柔光效果，9:16 竖屏",
+      "en": "26-year-old young woman walking out from door, white dress, long black hair flowing, delicate features, dazed eyes, stage lighting, soft focus effect, 9:16 vertical",
+      "negative": "colorful clothes, short hair, confident expression, outdoor, multiple people",
+      "camera": "medium shot, follow subject",
+      "mood": "ethereal, uncertain"
+    },
+    {
+      "shot_id": "E02_S22",
+      "duration": "6s",
+      "description": "李雪脸部特写，眼神迷茫",
+      "cn": "年轻女性脸部特写，迷茫空洞的眼神，苍白肤色，舞台聚光灯照射，轻微黑眼圈，像是刚从长梦中醒来，9:16 竖屏",
+      "en": "Young woman face close-up, dazed empty eyes, pale skin, stage spotlight shining, slight dark circles under eyes, like just waking from long dream, 9:16 vertical",
+      "negative": "confident eyes, tanned skin, smiling, bright natural lighting, outdoor",
+      "camera": "close-up, static",
+      "mood": "haunting, uncanny"
+    },
+    {
+      "shot_id": "E02_S23",
+      "duration": "10s",
+      "description": "林深猛地站起来，椅子倒地",
+      "cn": "观众席中景，32 岁男性猛地从座位上站起，身后椅子翻倒落地，周围观众转头看他，动作突然，冲击感强，9:16 竖屏",
+      "en": "Audience medium shot, 32-year-old male suddenly standing up from seat, chair behind falling over, surrounding audience turning to look, sudden movement, strong impact, 9:16 vertical",
+      "negative": "sitting, calm, no chair falling, empty seats, outdoor",
+      "camera": "medium shot, quick push in",
+      "mood": "shocked, dramatic"
+    },
+    {
+      "shot_id": "E02_S24",
+      "duration": "8s",
+      "description": "李雪说话，声音轻柔",
+      "cn": "年轻女性近景，站在舞台中央说话，嘴唇微动，表情略带悲伤，舞台聚光灯，背景虚化，柔光布景，9:16 竖屏",
+      "en": "Young woman medium shot, standing at stage center speaking, lips moving slightly, expression slightly sad, stage spotlight, background blurred, soft lighting setup, 9:16 vertical",
+      "negative": "shouting, confident, harsh lighting, outdoor, multiple speakers",
+      "camera": "medium close-up, static",
+      "mood": "melancholic, eerie"
+    },
+    {
+      "shot_id": "E02_S25",
+      "duration": "6s",
+      "description": "李雪右手食指微微颤抖的特写",
+      "cn": "女性手部特写，右手食指微微颤抖，不自主的神经性动作，白色连衣裙背景，舞台灯光照射，细节清晰，9:16 竖屏",
+      "en": "Female hand close-up, right index finger trembling slightly, involuntary nervous movement, white dress background, stage lighting, clear details, 9:16 vertical",
+      "negative": "steady hand, multiple fingers, colorful nails, outdoor, bright natural light",
+      "camera": "extreme close-up, micro push in",
+      "mood": "telling detail, foreshadowing"
+    },
+    {
+      "shot_id": "E02_S26",
+      "duration": "10s",
+      "description": "林深举手提问，话筒递过来",
+      "cn": "观众席中景，32 岁男性举起右手，工作人员递来黑色话筒，周围观众注视，发布会现场背景，冷色调灯光，9:16 竖屏",
+      "en": "Audience medium shot, 32-year-old male raising right hand, staff handing over black microphone, surrounding audience watching, conference hall background, cold tone lighting, 9:16 vertical",
+      "negative": "sitting, no microphone, outdoor, warm lighting, empty seats",
+      "camera": "medium shot, static",
+      "mood": "confrontational, tense"
+    },
+    {
+      "shot_id": "E02_S27",
+      "duration": "12s",
+      "description": "顾言微笑，说出林深的身份，全场寂静",
+      "cn": "双人镜头，舞台上顾言微笑看着台下林深，话筒在两人之间，背景全息屏幕，全场观众模糊，紧张对峙氛围，9:16 竖屏",
+      "en": "Two-shot, Gu Yan on stage smiling looking at Lin Shen in audience, microphone between them, background holographic screen, audience blurred, tense confrontation atmosphere, 9:16 vertical",
+      "negative": "angry expression, no audience, outdoor, casual clothes, warm lighting",
+      "camera": "medium two-shot, slow push in",
+      "mood": "revelation, power play"
+    },
+    {
+      "shot_id": "E02_S28",
+      "duration": "8s",
+      "description": "下午 5:00，顶层办公室，落地窗俯瞰北京",
+      "cn": "顶层办公室全景，整面落地窗，窗外北京城市全景，下午阳光斜射入室内，现代化装修风格，沙发茶几，9:16 竖屏",
+      "en": "Top floor office panorama, full wall of floor-to-ceiling windows, Beijing city panorama outside, afternoon sunlight streaming in, modern decoration style, sofa and coffee table, 9:16 vertical",
+      "negative": "small windows, night, old furniture, cluttered, outdoor",
+      "camera": "wide shot, static",
+      "mood": "power, isolation"
+    },
+    {
+      "shot_id": "E02_S29",
+      "duration": "10s",
+      "description": "顾言讲述女儿顾小雨的故事",
+      "cn": "40 岁男性近景，站在落地窗前讲述，眼神悲伤，背光是北京城市景观，情感流露，电影级布光，9:16 竖屏",
+      "en": "40-year-old male close-up, standing before floor-to-ceiling window speaking, sad eyes, backlight is Beijing cityscape, emotional expression, cinematic lighting, 9:16 vertical",
+      "negative": "smiling, casual, indoor background, multiple people, bright lighting",
+      "camera": "close-up, slow push in",
+      "mood": "personal, tragic backstory"
+    },
+    {
+      "shot_id": "E02_S30",
+      "duration": "8s",
+      "description": "墙壁打开，露出服务器机房，蓝色指示灯闪烁",
+      "cn": "办公室墙壁缓缓滑开，露出后面服务器机房，无数黑色机柜排列，蓝色指示灯闪烁，科技感强烈，冷色调，9:16 竖屏",
+      "en": "Office wall sliding open slowly, revealing server room behind, countless black cabinets arranged, blue indicator lights blinking, strong tech feel, cold tone, 9:16 vertical",
+      "negative": "no wall movement, warm lighting, empty room, outdoor, old servers",
+      "camera": "medium shot, horizontal pan",
+      "mood": "reveal, technological awe"
+    },
+    {
+      "shot_id": "E02_S31",
+      "duration": "6s",
+      "description": "林深看到标签 0731 - 苏雨的特写",
+      "cn": "服务器机柜标签特写，白色标签上黑色文字 0731 - 苏雨，蓝色指示灯在旁闪烁，金属机柜表面反光，9:16 竖屏",
+      "en": "Server cabinet label close-up, white label with black text 0731 - 苏雨，blue indicator light blinking beside, metal cabinet surface reflecting, 9:16 vertical",
+      "negative": "colorful label, handwritten, no number, blurred text, outdoor",
+      "camera": "extreme close-up, micro push in",
+      "mood": "emotional, recognition"
+    },
+    {
+      "shot_id": "E02_S32",
+      "duration": "10s",
+      "description": "林深戴上银色头盔，顾言倒计时",
+      "cn": "32 岁男性双手将银色头盔戴在头上，头盔内侧布满细小电极，对面 40 岁男性站立倒计时，办公室环境，科技感设备，9:16 竖屏",
+      "en": "32-year-old male placing silver helmet on head with both hands, helmet interior covered with tiny electrodes, 40-year-old male standing opposite counting down, office environment, tech equipment, 9:16 vertical",
+      "negative": "no helmet, colorful helmet, outdoor, multiple people, casual clothes",
+      "camera": "medium shot, static",
+      "mood": "threshold, point of no return"
+    },
+    {
+      "shot_id": "E02_S33",
+      "duration": "5s",
+      "description": "林深闭眼，世界陷入黑暗",
+      "cn": "男性闭眼脸部特写，头盔覆盖头部，周围光线逐渐变暗至全黑，淡出效果，电流音效视觉化，9:16 竖屏",
+      "en": "Male closed eyes face close-up, helmet covering head, surrounding light gradually dimming to complete black, fade out effect, electric sound visualized, 9:16 vertical",
+      "negative": "open eyes, bright lighting, no helmet, outdoor, multiple people",
+      "camera": "close-up, fade to black",
+      "mood": "transition, unknown"
+    },
+    {
+      "shot_id": "E02_S34",
+      "duration": "8s",
+      "description": "服务器机房蓝色灯光在黑暗中闪烁",
+      "cn": "黑暗环境中，服务器蓝色指示灯模糊闪烁，光斑效果，深海般氛围，神秘感，镜头失焦，9:16 竖屏",
+      "en": "Dark environment, server blue indicator lights blinking blurred, bokeh effect, deep sea-like atmosphere, mysterious feel, lens out of focus, 9:16 vertical",
+      "negative": "bright, clear focus, warm lighting, outdoor, multiple colors",
+      "camera": "abstract shot, blurry",
+      "mood": "liminal, dreamlike"
+    },
+    {
+      "shot_id": "E02_S35",
+      "duration": "10s",
+      "description": "黑屏，白色文字浮现：她会在那里等你",
+      "cn": "黑色背景，白色中文字幕她会在那里等你逐字浮现，简洁字体，淡入淡出效果，悬念收尾，9:16 竖屏",
+      "en": "Black background, white Chinese subtitle 她会在那里等你 (She will be waiting for you) appearing character by character, simple font, fade in fade out effect, suspenseful ending, 9:16 vertical",
+      "negative": "colorful, light background, multiple lines, handwritten, blurred",
+      "camera": "static text on black",
+      "mood": "ominous, promising"
+    }
+  ],
+  "style_guide": {
+    "color_palette": {
+      "office": "cold gray, white board, natural light",
+      "conference": "dark hall, stage spotlight, holographic blue",
+      "top_floor": "warm sunset, city view, luxury modern",
+      "server_room": "deep blue, black cabinets, indicator lights"
+    },
+    "lighting": "high contrast, spotlight for drama, cold tones for tech",
+    "camera_style": "slow push-ins for revelations, quick pushes for shocks",
+    "mood": "tense, mysterious, emotionally charged, philosophical"
+  },
+  "notes": {
+    "douyin_version": "Use 9:16 aspect ratio, optimize for mobile vertical viewing",
+    "bilibili_version": "Use 16:9 aspect ratio, cinematic widescreen composition",
+    "ai_tools": "即梦 (Jimeng) / 可灵 (Kling) - copy cn field for Chinese AI tools",
+    "negative_prompts": "Use negative field to avoid unwanted elements",
+    "key_details": "Li Xue's trembling finger (S25) is crucial foreshadowing"
+  }
+}

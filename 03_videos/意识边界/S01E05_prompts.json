@@ -1,0 +1,452 @@
+{
+  "project": "意识边界",
+  "episode": "S01E05",
+  "title": "追捕开始",
+  "total_shots": 42,
+  "aspect_ratios": {
+    "douyin": "9:16",
+    "bilibili": "16:9"
+  },
+  "shots": [
+    {
+      "shot_id": "E05_S01",
+      "duration": "5s",
+      "description": "凌晨 2 点，林深公寓，电脑屏幕",
+      "cn": "凌晨公寓内景，32 岁男性坐在电脑前，屏幕蓝光照射脸部，房间昏暗，窗外黑夜，冷色调，疲惫氛围，9:16 竖屏",
+      "en": "Early morning apartment interior, 32-year-old male sitting before computer, screen blue light on face, room dim, night outside window, cold tone, exhausted atmosphere, 9:16 vertical",
+      "negative": "bright lighting, daytime, multiple people, outdoor, warm tones, smiling",
+      "camera": "medium shot, static",
+      "mood": "isolated, tired, obsessive"
+    },
+    {
+      "shot_id": "E05_S02",
+      "duration": "6s",
+      "description": "林深尝试密码，表情疲惫",
+      "cn": "32 岁亚洲男性脸部近景，疲惫表情，眼睛布满血丝，尝试输入密码，屏幕蓝光照射，9:16 竖屏",
+      "en": "32-year-old Asian male medium close-up, exhausted expression, bloodshot eyes, trying to input password, screen blue light, 9:16 vertical",
+      "negative": "well-rested, smiling, natural lighting, outdoor, multiple people, confident",
+      "camera": "medium close-up, static",
+      "mood": "frustrated, exhausted"
+    },
+    {
+      "shot_id": "E05_S03",
+      "duration": "8s",
+      "description": "屏幕显示密码输入失败提示",
+      "cn": "电脑屏幕特写，显示红色密码错误提示，密码输入框，深色界面，白色文字，红色警告边框，9:16 竖屏",
+      "en": "Computer screen close-up, displaying red password error message, password input box, dark interface, white text, red warning border, 9:16 vertical",
+      "negative": "light theme, green success, colorful, handwritten, outdoor, multiple windows",
+      "camera": "close-up, static",
+      "mood": "failure, frustrating"
+    },
+    {
+      "shot_id": "E05_S04",
+      "duration": "10s",
+      "description": "林深闭眼，想起苏雨的话",
+      "cn": "32 岁男性闭眼特写，柔焦闪回效果，女性声音画外音，暖色调回忆光效，疲惫表情，9:16 竖屏",
+      "en": "32-year-old male closed eyes close-up, soft focus flashback effect, female voice over, warm tone memory light, exhausted expression, 9:16 vertical",
+      "negative": "open eyes, sharp focus, cold lighting, outdoor, multiple people, smiling",
+      "camera": "close-up, soft focus",
+      "mood": "nostalgic, emotional"
+    },
+    {
+      "shot_id": "E05_S05",
+      "duration": "8s",
+      "description": "林深睁眼，猛地坐直",
+      "cn": "32 岁男性突然睁眼，猛地坐直身体，恍然大悟表情，屏幕蓝光照射，房间昏暗，9:16 竖屏",
+      "en": "32-year-old male suddenly opening eyes, sitting up straight abruptly, realization expression, screen blue light, room dim, 9:16 vertical",
+      "negative": "closed eyes, slow movement, calm, natural lighting, outdoor, multiple people",
+      "camera": "medium close-up, quick push in",
+      "mood": "realization, determined"
+    },
+    {
+      "shot_id": "E05_S06",
+      "duration": "10s",
+      "description": "林深发送邮件询问归零协议",
+      "cn": "电脑屏幕显示加密邮件界面，主题归零协议，中文内容，发送按钮点击，深色安全邮箱 UI，9:16 竖屏",
+      "en": "Computer screen displaying encrypted email interface, subject 归零协议 (Zero Protocol), Chinese content, send button clicked, dark secure email UI, 9:16 vertical",
+      "negative": "light theme, no subject, colorful, handwritten, outdoor, multiple tabs",
+      "camera": "close-up, static",
+      "mood": "urgent, seeking"
+    },
+    {
+      "shot_id": "E05_S07",
+      "duration": "12s",
+      "description": "回复邮件来了，内容滚动",
+      "cn": "电脑屏幕显示回复邮件，中文文字滚动显示，密码 ZERO_0731_20440320 清晰可见，深色邮箱界面，9:16 竖屏",
+      "en": "Computer screen displaying reply email, Chinese text scrolling, password ZERO_0731_20440320 clearly visible, dark email interface, 9:16 vertical",
+      "negative": "light theme, no password, colorful, handwritten, outdoor, multiple emails",
+      "camera": "close-up, follow scrolling text",
+      "mood": "revelation, breakthrough"
+    },
+    {
+      "shot_id": "E05_S08",
+      "duration": "8s",
+      "description": "林深看时间，凌晨 2:17",
+      "cn": "电脑右下角时间特写，显示凌晨 2:17，深色任务栏，白色数字，旁边邮件图标，紧迫感，9:16 竖屏",
+      "en": "Computer bottom right corner time close-up, displaying 2:17 AM, dark taskbar, white numbers, email icon beside, urgency feel, 9:16 vertical",
+      "negative": "daytime, bright theme, no time, colorful, outdoor",
+      "camera": "extreme close-up, static",
+      "mood": "urgent, time pressure"
+    },
+    {
+      "shot_id": "E05_S09",
+      "duration": "10s",
+      "description": "林深抓起外套和车钥匙",
+      "cn": "32 岁男性快速站起，抓起椅背上外套和桌上车钥匙，动作急促，屏幕蓝光照射，房间昏暗，9:16 竖屏",
+      "en": "32-year-old male quickly standing up, grabbing jacket from chair back and car keys from desk, hurried movement, screen blue light, room dim, 9:16 vertical",
+      "negative": "slow movement, sitting, calm, bright lighting, outdoor, multiple people",
+      "camera": "medium shot, follow action",
+      "mood": "urgent, decisive"
+    },
+    {
+      "shot_id": "E05_S10",
+      "duration": "12s",
+      "description": "林深发送加密短信给周明哲",
+      "cn": "手机屏幕特写，显示加密短信界面，收件人周明哲，内容我找到了密码现在去深维科技，深色安全短信 UI，9:16 竖屏",
+      "en": "Phone screen close-up, displaying encrypted SMS interface, recipient 周明哲，content 我找到了密码现在去深维科技，dark secure SMS UI, 9:16 vertical",
+      "negative": "light theme, no content, colorful, handwritten, outdoor, multiple messages",
+      "camera": "close-up, static",
+      "mood": "urgent, warning"
+    },
+    {
+      "shot_id": "E05_S11",
+      "duration": "8s",
+      "description": "林深冲出公寓门",
+      "cn": "32 岁男性冲出公寓门，动作迅速，门在身后关闭，楼道昏暗灯光，外套穿在身上，9:16 竖屏",
+      "en": "32-year-old male rushing out of apartment door, fast movement, door closing behind, hallway dim light, jacket on body, 9:16 vertical",
+      "negative": "slow movement, entering, bright lighting, outdoor, multiple people, no jacket",
+      "camera": "medium shot, follow subject",
+      "mood": "urgent, fleeing"
+    },
+    {
+      "shot_id": "E05_S12",
+      "duration": "10s",
+      "description": "楼道灯光闪烁，林深奔跑下楼",
+      "cn": "俯拍视角，32 岁男性在楼道奔跑下楼，灯光闪烁，影子晃动，紧张氛围，动作模糊，9:16 竖屏",
+      "en": "Overhead view, 32-year-old male running down stairs in hallway, lights flickering, shadows moving, tense atmosphere, motion blur, 9:16 vertical",
+      "negative": "walking, still, bright lighting, outdoor, multiple people, calm",
+      "camera": "high angle shot, static",
+      "mood": "fleeing, urgent"
+    },
+    {
+      "shot_id": "E05_S13",
+      "duration": "8s",
+      "description": "凌晨 3 点，深维科技大楼外景",
+      "cn": "深维科技总部大楼凌晨外景，现代摩天大楼，玻璃幕墙反射月光，大楼灯火通明，北京城市背景，仰拍，9:16 竖屏",
+      "en": "DeepDimension Tech headquarters early morning exterior, modern skyscraper, glass facade reflecting moonlight, building fully lit, Beijing city background, low angle, 9:16 vertical",
+      "negative": "daytime, old building, dark windows, horizontal view, ancient architecture",
+      "camera": "wide shot, tilt up",
+      "mood": "imposing, ominous"
+    },
+    {
+      "shot_id": "E05_S14",
+      "duration": "10s",
+      "description": "林深车停在两个街区外，下车",
+      "cn": "深夜街道，黑色轿车停在路边，32 岁男性下车，关车门，街道空无一人，路灯昏黄，9:16 竖屏",
+      "en": "Late night street, black car parked on roadside, 32-year-old male getting out, closing car door, street empty, streetlight dim yellow, 9:16 vertical",
+      "negative": "daytime, crowded, multiple cars, indoor, bright lighting, smiling",
+      "camera": "medium shot, follow subject",
+      "mood": "isolated, stealthy"
+    },
+    {
+      "shot_id": "E05_S15",
+      "duration": "12s",
+      "description": "林深步行走向大楼，影子很长",
+      "cn": "32 岁男性在空荡街道步行，路灯下拉长影子，走向远处摩天大楼，凌晨街道空无一人，冷色调，9:16 竖屏",
+      "en": "32-year-old male walking on empty street, long shadow under streetlight, walking toward distant skyscraper, early morning street empty, cold tone, 9:16 vertical",
+      "negative": "daytime, crowded, multiple people, warm lighting, indoor, smiling",
+      "camera": "full shot, follow subject from behind",
+      "mood": "lonely, determined"
+    },
+    {
+      "shot_id": "E05_S16",
+      "duration": "8s",
+      "description": "深维科技大楼灯火通明",
+      "cn": "深维科技大楼仰拍视角，整栋楼灯火通明，玻璃幕墙反射灯光，像活着的生物，凌晨夜空背景，9:16 竖屏",
+      "en": "DeepDimension Tech building low angle view, entire building fully lit, glass facade reflecting lights, like living organism, early morning night sky background, 9:16 vertical",
+      "negative": "dark building, daytime, old architecture, horizontal view, no lights",
+      "camera": "wide shot, slow tilt up",
+      "mood": "ominous, alive"
+    },
+    {
+      "shot_id": "E05_S17",
+      "duration": "10s",
+      "description": "林深绕到大楼背面，员工入口",
+      "cn": "32 岁男性绕到大楼背面，员工入口标识可见，昏暗灯光，金属门，监控摄像头（已关闭），9:16 竖屏",
+      "en": "32-year-old male walking around to building back, employee entrance sign visible, dim lighting, metal door, security camera (turned off), 9:16 vertical",
+      "negative": "front entrance, bright lighting, multiple people, daytime, indoor, main lobby",
+      "camera": "medium shot, follow subject",
+      "mood": "stealthy, covert"
+    },
+    {
+      "shot_id": "E05_S18",
+      "duration": "12s",
+      "description": "林深拿出破解器，贴在门禁上",
+      "cn": "手部特写，拿出小型电子设备破解器，贴在门禁读卡器上，设备指示灯开始闪烁，凌晨昏暗环境，9:16 竖屏",
+      "en": "Hand close-up, taking out small electronic device cracker, pressing against door card reader, device indicator light starting to blink, early morning dim environment, 9:16 vertical",
+      "negative": "no device, key card, bright lighting, outdoor daytime, multiple hands, colorful",
+      "camera": "extreme close-up, static",
+      "mood": "technical, tense"
+    },
+    {
+      "shot_id": "E05_S19",
+      "duration": "8s",
+      "description": "破解器指示灯闪烁",
+      "cn": "破解器极端特写，红色和绿色指示灯交替闪烁，小型设备，金属质感，门禁读卡器背景，9:16 竖屏",
+      "en": "Cracker extreme close-up, red and green indicator lights alternating blink, small device, metallic texture, door card reader background, 9:16 vertical",
+      "negative": "no lights, static, plastic look, bright lighting, outdoor, colorful",
+      "camera": "extreme close-up, static",
+      "mood": "processing, tense"
+    },
+    {
+      "shot_id": "E05_S20",
+      "duration": "10s",
+      "description": "门禁绿灯亮起，门打开",
+      "cn": "门禁读卡器特写，红色灯变绿色，发出滴声，电子锁解锁声，金属门缓缓打开一条缝，9:16 竖屏",
+      "en": "Door card reader close-up, red light turning green, making beep sound, electronic lock unlock sound, metal door slowly opening a crack, 9:16 vertical",
+      "negative": "red light, no sound, door closed, bright lighting, outdoor, multiple doors",
+      "camera": "close-up, static",
+      "mood": "success, breakthrough"
+    },
+    {
+      "shot_id": "E05_S21",
+      "duration": "8s",
+      "description": "林深闪身进入大楼",
+      "cn": "32 岁男性侧身闪进打开的门缝，动作迅速敏捷，门在身后关闭，大楼内部昏暗走廊，9:16 竖屏",
+      "en": "32-year-old male slipping sideways through opened door crack, fast agile movement, door closing behind, building interior dim corridor, 9:16 vertical",
+      "negative": "walking normally, slow, door open, bright lighting, outdoor, multiple people",
+      "camera": "medium shot, follow subject",
+      "mood": "stealthy, infiltrating"
+    },
+    {
+      "shot_id": "E05_S22",
+      "duration": "10s",
+      "description": "地下二层电梯门打开",
+      "cn": "电梯门缓缓打开，露出地下二层走廊，冷色调灯光，金属墙面，32 岁男性走出电梯，9:16 竖屏",
+      "en": "Elevator door slowly opening, revealing underground level 2 corridor, cold tone lighting, metal walls, 32-year-old male walking out of elevator, 9:16 vertical",
+      "negative": "elevator closed, bright lighting, warm tones, outdoor, multiple people, old elevator",
+      "camera": "medium shot, static",
+      "mood": "arriving, tense"
+    },
+    {
+      "shot_id": "E05_S23",
+      "duration": "12s",
+      "description": "走廊两侧服务器蓝光闪烁",
+      "cn": "地下走廊全景，两侧透明玻璃墙后是服务器机柜，蓝色指示灯闪烁，像深海生物发光，冷色调，9:16 竖屏",
+      "en": "Underground corridor panorama, transparent glass walls on both sides showing server cabinets, blue indicator lights blinking, like deep sea creature bioluminescence, cold tone, 9:16 vertical",
+      "negative": "warm lighting, no servers, outdoor, empty corridor, bright, multiple people",
+      "camera": "wide shot, slow horizontal pan",
+      "mood": "eerie, technological"
+    },
+    {
+      "shot_id": "E05_S24",
+      "duration": "10s",
+      "description": "金属门，手掌扫描仪",
+      "cn": "走廊尽头金属门特写，门旁有手掌扫描仪，金属质感，冷光照射，安全级别标识，9:16 竖屏",
+      "en": "Corridor end metal door close-up, palm scanner beside door, metallic texture, cold light, security level indicator, 9:16 vertical",
+      "negative": "wooden door, no scanner, warm lighting, outdoor, old door, multiple doors",
+      "camera": "close-up, static",
+      "mood": "barrier, secure"
+    },
+    {
+      "shot_id": "E05_S25",
+      "duration": "8s",
+      "description": "林深把手掌贴在扫描仪上",
+      "cn": "男性手掌贴在扫描仪玻璃上，扫描仪红光扫描手掌，屏幕显示身份验证失败，红色警告，9:16 竖屏",
+      "en": "Male palm pressing against scanner glass, scanner red light scanning palm, screen displaying identity verification failed, red warning, 9:16 vertical",
+      "negative": "successful scan, green light, no hand, bright lighting, outdoor, multiple hands",
+      "camera": "close-up, static",
+      "mood": "failure, obstacle"
+    },
+    {
+      "shot_id": "E05_S26",
+      "duration": "10s",
+      "description": "林深连接破解器到扫描仪",
+      "cn": "手部特写，将破解器连接到扫描仪侧面接口，数据线插入，设备指示灯亮起，金属质感，9:16 竖屏",
+      "en": "Hand close-up, connecting cracker to scanner side interface, data cable inserting, device indicator light on, metallic texture, 9:16 vertical",
+      "negative": "no device, no cable, bright lighting, outdoor, multiple hands, plastic",
+      "camera": "extreme close-up, static",
+      "mood": "technical, hacking"
+    },
+    {
+      "shot_id": "E05_S27",
+      "duration": "12s",
+      "description": "屏幕显示破解进度条",
+      "cn": "扫描仪小屏幕特写，显示破解进度条，红色警告文字未授权访问，进度条缓慢前进，深色界面，9:16 竖屏",
+      "en": "Scanner small screen close-up, displaying cracking progress bar, red warning text unauthorized access, progress bar moving slowly, dark interface, 9:16 vertical",
+      "negative": "light theme, no progress, green success, colorful, outdoor, multiple screens",
+      "camera": "close-up, static",
+      "mood": "tense, processing"
+    },
+    {
+      "shot_id": "E05_S28",
+      "duration": "8s",
+      "description": "破解成功，门缓缓打开",
+      "cn": "扫描仪屏幕显示绿色破解成功，液压机械声，金属门缓缓向两侧打开，露出后面黑暗空间，9:16 竖屏",
+      "en": "Scanner screen displaying green cracking success, hydraulic mechanical sound, metal door slowly opening to both sides, revealing dark space behind, 9:16 vertical",
+      "negative": "failure, door closed, red light, bright lighting, outdoor, multiple doors",
+      "camera": "medium shot, static",
+      "mood": "success, entering"
+    },
+    {
+      "shot_id": "E05_S29",
+      "duration": "10s",
+      "description": "林深冲进门内",
+      "cn": "32 岁男性快速冲进打开的门，动作果断，外套飘动，进入黑暗空间，门在身后保持打开，9:16 竖屏",
+      "en": "32-year-old male quickly rushing through opened door, decisive movement, jacket flowing, entering dark space, door staying open behind, 9:16 vertical",
+      "negative": "walking slowly, hesitant, bright space, outdoor, multiple people, exiting",
+      "camera": "medium shot, follow subject",
+      "mood": "determined, entering"
+    },
+    {
+      "shot_id": "E05_S30",
+      "duration": "10s",
+      "description": "电梯下降，林深耳朵发胀",
+      "cn": "电梯内景，32 岁男性站立，手按耳朵，表情不适，电梯楼层数字快速下降，B1→B2→B3，9:16 竖屏",
+      "en": "Elevator interior, 32-year-old male standing, hand on ear, uncomfortable expression, elevator floor numbers rapidly descending, B1→B2→B3, 9:16 vertical",
+      "negative": "calm expression, ascending, bright lighting, outdoor, multiple people, smiling",
+      "camera": "medium shot, static",
+      "mood": "descending, discomfort"
+    },
+    {
+      "shot_id": "E05_S31",
+      "duration": "12s",
+      "description": "黑色盒子，旁边站着黑衣人",
+      "cn": "地下三层空间，中央黑色立方体盒子，旁边站着穿黑色西装男性，胸前银色莫比乌斯环徽章，冷光照射，9:16 竖屏",
+      "en": "Underground level 3 space, central black cube box, male in black suit standing beside, silver Mobius strip badge on chest, cold light, 9:16 vertical",
+      "negative": "white box, no person, casual clothes, warm lighting, outdoor, multiple people",
+      "camera": "medium shot, static",
+      "mood": "confrontational, mysterious"
+    },
+    {
+      "shot_id": "E05_S32",
+      "duration": "10s",
+      "description": "林深握紧口袋里的破解器",
+      "cn": "手部特写，在口袋里握紧小型破解器，指节发白，黑色裤子背景，紧张状态，9:16 竖屏",
+      "en": "Hand close-up, clenching small cracker inside pocket, knuckles white, black pants background, tense state, 9:16 vertical",
+      "negative": "loose grip, empty hand, bright lighting, outdoor, multiple hands, relaxed",
+      "camera": "extreme close-up, static",
+      "mood": "tense, prepared"
+    },
+    {
+      "shot_id": "E05_S33",
+      "duration": "12s",
+      "description": "黑衣人按下耳麦，呼叫支援",
+      "cn": "黑衣人近景，手指按下耳麦，嘴唇微动说话，表情冷静，黑色西装，银色徽章，冷光照射，9:16 竖屏",
+      "en": "Black-suited male medium close-up, finger pressing earpiece, lips moving speaking, calm expression, black suit, silver badge, cold light, 9:16 vertical",
+      "negative": "no earpiece, casual clothes, warm lighting, outdoor, multiple people, smiling",
+      "camera": "medium close-up, static",
+      "mood": "professional, threatening"
+    },
+    {
+      "shot_id": "E05_S34",
+      "duration": "10s",
+      "description": "脚步声从四面八方传来",
+      "cn": "360 度环绕视角，地下空间，多个脚步声方向，影子从不同方向接近，紧张包围氛围，9:16 竖屏",
+      "en": "360 degree orbit view, underground space, multiple footsteps from different directions, shadows approaching from various angles, tense encirclement atmosphere, 9:16 vertical",
+      "negative": "single direction, bright lighting, outdoor, multiple people visible, calm",
+      "camera": "medium shot, 360 orbit",
+      "mood": "surrounded, trapped"
+    },
+    {
+      "shot_id": "E05_S35",
+      "duration": "15s",
+      "description": "黑衣人揭露苏雨碎片在这里",
+      "cn": "黑衣人近景，指向黑色盒子，表情神秘，透露重要信息，冷光照射，黑色西装，银色徽章，9:16 竖屏",
+      "en": "Black-suited male medium close-up, pointing at black box, mysterious expression, revealing important information, cold light, black suit, silver badge, 9:16 vertical",
+      "negative": "casual clothes, warm lighting, outdoor, multiple people, smiling, no pointing",
+      "camera": "medium close-up, slow push in",
+      "mood": "revelatory, dramatic"
+    },
+    {
+      "shot_id": "E05_S36",
+      "duration": "12s",
+      "description": "林深震惊，愣住",
+      "cn": "32 岁男性脸部特写，震惊表情，眼睛睁大，嘴巴微张，听到真相后的冲击，冷光照射，9:16 竖屏",
+      "en": "32-year-old male face close-up, shocked expression, eyes wide, mouth slightly open, impact after hearing truth, cold light, 9:16 vertical",
+      "negative": "calm, smiling, natural expression, warm lighting, outdoor, multiple people",
+      "camera": "close-up, quick push in",
+      "mood": "shocked, realization"
+    },
+    {
+      "shot_id": "E05_S37",
+      "duration": "15s",
+      "description": "黑衣人解释归零协议代价",
+      "cn": "黑衣人近景，解释时表情复杂，眼神带同情，手势辅助，黑色西装，冷光照射，地下空间背景，9:16 竖屏",
+      "en": "Black-suited male medium close-up, complex expression when explaining, eyes with sympathy, hand gestures assisting, black suit, cold light, underground space background, 9:16 vertical",
+      "negative": "casual clothes, smiling, no gestures, warm lighting, outdoor, multiple people",
+      "camera": "medium close-up, static",
+      "mood": "informative, grave"
+    },
+    {
+      "shot_id": "E05_S38",
+      "duration": "12s",
+      "description": "林深沉默，握紧拳头",
+      "cn": "32 岁男性近景，沉默思考，手握紧拳头，指节发白，表情决绝，冷光照射，地下空间背景，9:16 竖屏",
+      "en": "32-year-old male medium shot, silent thinking, hand clenching into fist, knuckles white, determined expression, cold light, underground space background, 9:16 vertical",
+      "negative": "relaxed hand, smiling, warm lighting, outdoor, multiple people, casual",
+      "camera": "medium shot, static",
+      "mood": "deciding, resolute"
+    },
+    {
+      "shot_id": "E05_S39",
+      "duration": "15s",
+      "description": "黑衣人侧身让开",
+      "cn": "黑衣人侧身让路，手势示意请进，表情复杂，黑色西装，银色徽章，黑色盒子在背景，9:16 竖屏",
+      "en": "Black-suited male stepping aside making way, hand gesture please enter, complex expression, black suit, silver badge, black box in background, 9:16 vertical",
+      "negative": "blocking way, aggressive, casual clothes, warm lighting, outdoor, multiple people",
+      "camera": "medium shot, static",
+      "mood": "allowing, transition"
+    },
+    {
+      "shot_id": "E05_S40",
+      "duration": "10s",
+      "description": "林深走进黑色盒子",
+      "cn": "32 岁男性走向黑色立方体盒子，进入内部，背影，外套飘动，冷光照射，神秘氛围，9:16 竖屏",
+      "en": "32-year-old male walking toward black cube box, entering interior, back view, jacket flowing, cold light, mysterious atmosphere, 9:16 vertical",
+      "negative": "walking away, casual clothes, bright lighting, outdoor, multiple people, smiling",
+      "camera": "medium shot, follow subject",
+      "mood": "entering, threshold"
+    },
+    {
+      "shot_id": "E05_S41",
+      "duration": "15s",
+      "description": "白色房间，苏雨坐在白色椅子上",
+      "cn": "纯白房间内部，30 岁女性穿白色衣服坐在白色椅子上，抬头看向镜头，眼泪在眼眶，柔光过曝效果，梦幻氛围，9:16 竖屏",
+      "en": "Pure white room interior, 30-year-old female in white clothes sitting on white chair, looking up at camera, tears in eyes, soft focus overexposed effect, dreamy atmosphere, 9:16 vertical",
+      "negative": "dark room, colorful clothes, standing, harsh lighting, outdoor, multiple people, smiling",
+      "camera": "wide shot, slow push in",
+      "mood": "ethereal, emotional, reunion"
+    },
+    {
+      "shot_id": "E05_S42",
+      "duration": "20s",
+      "description": "黑屏，白色文字：她们自由了",
+      "cn": "纯黑背景，白色中文字幕她们自由了逐字浮现，简洁无衬线字体，淡入淡出效果，然后显示第一卷完，9:16 竖屏",
+      "en": "Pure black background, white Chinese subtitle 她们自由了 (They are free) appearing character by character, simple sans-serif font, fade in fade out effect, then displaying 第一卷完 (End of Volume 1), 9:16 vertical",
+      "negative": "colorful, light background, multiple lines, handwritten, blurred, no text",
+      "camera": "static text on black",
+      "mood": "conclusion, bittersweet, open ending"
+    }
+  ],
+  "style_guide": {
+    "color_palette": {
+      "lin_apartment": "cold blue, screen glow, dark shadows",
+      "shenwei_exterior": "night black, building lights, moonlight",
+      "underground": "deep blue, server lights, cold metallic",
+      "black_box": "pure black, light absorbing, mysterious",
+      "white_room": "pure white, overexposed, ethereal"
+    },
+    "lighting": "high contrast throughout, cold for tech spaces, warm for flashback, pure white for ending",
+    "camera_style": "close-ups for tension, wide shots for scale, 360 orbit for encirclement",
+    "mood": "tense, stealthy, confrontational, emotional, bittersweet conclusion"
+  },
+  "notes": {
+    "douyin_version": "Use 9:16 aspect ratio, optimize for mobile vertical viewing",
+    "bilibili_version": "Use 16:9 aspect ratio, cinematic widescreen composition",
+    "ai_tools": "即梦 (Jimeng) / 可灵 (Kling) - copy cn field for Chinese AI tools",
+    "negative_prompts": "Use negative field to avoid unwanted elements",
+    "key_details": "Cracker device should be small with blinking lights (S18-19), black box should be matte black (S31), white room should be pure white overexposed (S41)",
+    "vfx_heavy": "Shots 27 (progress bar), 34 (360 orbit), 41 (white room), 42 (text animation)"
+  }
+}
