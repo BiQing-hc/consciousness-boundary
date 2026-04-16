@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>在线阅读 - 意识边界</title>
+    <style>
+        :root {
+            --primary-color: #00d4ff;
+            --secondary-color: #7b2cbf;
+            --bg-color: #0a0a0f;
+            --text-color: #e0e0e0;
+            --card-bg: #12121a;
+            --chapter-bg: #1a1a25;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+        }
+        
+        /* 导航菜单 */
+        nav {
+            background: var(--card-bg);
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin: 20px auto 30px;
+            max-width: 1200px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            position: sticky;
+            top: 20px;
+            z-index: 100;
+        }
+        
+        nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            margin-right: 25px;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        nav a:hover {
+            background: var(--primary-color);
+            color: var(--bg-color);
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* 头部 */
+        .reading-header {
+            background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
+            padding: 60px 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 40px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+        }
+        
+        .reading-header h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .reading-header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        /* 阅读设置栏 */
+        .reading-controls {
+            background: var(--card-bg);
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .control-group label {
+            color: var(--primary-color);
+            font-weight: bold;
+        }
+        
+        .control-btn {
+            background: rgba(0, 212, 255, 0.2);
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 0.9em;
+        }
+        
+        .control-btn:hover {
+            background: var(--primary-color);
+            color: var(--bg-color);
+        }
+        
+        .control-btn.active {
+            background: var(--primary-color);
+            color: var(--bg-color);
+        }
+        
+        /* 章节导航 */
+        .chapter-nav {
+            background: var(--card-bg);
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .chapter-nav h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+        }
+        
+        .chapter-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 10px;
+        }
+        
+        .chapter-link {
+            background: var(--chapter-bg);
+            padding: 12px 15px;
+            border-radius: 8px;
+            color: var(--text-color);
+            text-decoration: none;
+            transition: all 0.3s;
+            border-left: 3px solid transparent;
+        }
+        
+        .chapter-link:hover {
+            background: rgba(0, 212, 255, 0.1);
+            border-left-color: var(--primary-color);
+            transform: translateX(5px);
+        }
+        
+        .chapter-link.active {
+            background: rgba(0, 212, 255, 0.2);
+            border-left-color: var(--primary-color);
+        }
+        
+        .chapter-link .volume {
+            font-size: 0.8em;
+            color: var(--secondary-color);
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .chapter-link .title {
+            font-weight: bold;
+        }
+        
+        .chapter-link .status {
+            font-size: 0.75em;
+            padding: 2px 8px;
+            border-radius: 10px;
+            margin-left: 8px;
+            float: right;
+        }
+        
+        .status-done {
+            background: #22c55e;
+            color: white;
+        }
+        
+        .status-pending {
+            background: #6b7280;
+            color: white;
+        }
+        
+        /* 阅读区域 */
+        .reading-area {
+            background: var(--card-bg);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        
+        .chapter-title {
+            color: var(--primary-color);
+            font-size: 2em;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        .chapter-meta {
+            text-align: center;
+            color: #888;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .chapter-content {
+            font-size: 18px;
+            line-height: 2;
+            text-align: justify;
+        }
+        
+        .chapter-content p {
+            margin-bottom: 25px;
+        }
+        
+        .chapter-content h2,
+        .chapter-content h3 {
+            color: var(--secondary-color);
+            margin: 40px 0 20px;
+        }
+        
+        .chapter-content .highlight {
+            background: rgba(123, 44, 191, 0.2);
+            padding: 20px;
+            border-left: 4px solid var(--secondary-color);
+            border-radius: 0 8px 8px 0;
+            margin: 30px 0;
+            font-style: italic;
+        }
+        
+        /* 章节切换按钮 */
+        .chapter-navigation {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .nav-btn {
+            background: var(--chapter-bg);
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            padding: 12px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .nav-btn:hover {
+            background: var(--primary-color);
+            color: var(--bg-color);
+        }
+        
+        .nav-btn.disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        /* 进度条 */
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--secondary-color), var(--primary-color));
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.3s;
+        }
+        
+        /* 返回顶部 */
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--primary-color);
+            color: var(--bg-color);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: all 0.3s;
+            border: none;
+            font-size: 1.5em;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        
+        .back-to-top.visible {
+            opacity: 1;
+        }
+        
+        .back-to-top:hover {
+            transform: translateY(-5px);
+        }
+        
+        /* 字体大小调节 */
+        .font-size-sm { font-size: 16px; }
+        .font-size-md { font-size: 18px; }
+        .font-size-lg { font-size: 20px; }
+        .font-size-xl { font-size: 22px; }
+        
+        /* 夜间模式 */
+        .night-mode {
+            --bg-color: #000000;
+            --text-color: #b0b0b0;
+            --card-bg: #0a0a0a;
+            --chapter-bg: #111111;
+        }
+        
+        /* 响应式 */
+        @media (max-width: 768px) {
+            .reading-header h1 {
+                font-size: 1.8em;
+            }
+            
+            .reading-area {
+                padding: 25px 20px;
+            }
+            
+            .chapter-content {
+                font-size: 16px;
+            }
+            
+            .chapter-list {
+                grid-template-columns: 1fr;
+            }
+            
+            .reading-controls {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            
+            nav {
+                padding: 10px 15px;
+            }
+            
+            nav a {
+                display: block;
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 阅读进度条 -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- 导航菜单 -->
+    <nav>
+        <a href="index.html">🏠 首页</a>
+        <a href="characters.html">👥 角色介绍</a>
+        <a href="story.html">📚 故事背景</a>
+        <a href="reading.html" class="active">📖 在线阅读</a>
+        <a href="https://github.com/BiQing-hc/consciousness-boundary" target="_blank">📦 GitHub</a>
+    </nav>
+
+    <div class="container">
+        <!-- 头部 -->
+        <div class="reading-header">
+            <h1>📖 意识边界</h1>
+            <p>Consciousness Boundary - 在线阅读</p>
+            <p style="margin-top: 10px; opacity: 0.8;">原创科幻 · 意识上传 · 数字永生</p>
+        </div>
+
+        <!-- 阅读设置 -->
+        <div class="reading-controls">
+            <div class="control-group">
+                <label>字体大小:</label>
+                <button class="control-btn" onclick="setFontSize('sm')">小</button>
+                <button class="control-btn active" onclick="setFontSize('md')">中</button>
+                <button class="control-btn" onclick="setFontSize('lg')">大</button>
+                <button class="control-btn" onclick="setFontSize('xl')">超大</button>
+            </div>
+            <div class="control-group">
+                <label>主题:</label>
+                <button class="control-btn" onclick="toggleNightMode()">🌙 夜间模式</button>
+            </div>
+        </div>
+
+        <!-- 章节导航 -->
+        <div class="chapter-nav">
+            <h3>📑 章节目录</h3>
+            <div class="chapter-list" id="chapterList">
+                <!-- 第一卷 -->
+                <a href="#chapter1" class="chapter-link active">
+                    <span class="volume">第一卷：镜像</span>
+                    <span class="title">第 1 章 来自逝者的邮件</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <a href="#chapter2" class="chapter-link">
+                    <span class="volume">第一卷：镜像</span>
+                    <span class="title">第 2 章 深维科技</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <a href="#chapter3" class="chapter-link">
+                    <span class="volume">第一卷：镜像</span>
+                    <span class="title">第 3 章 数字副本</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <a href="#chapter4" class="chapter-link">
+                    <span class="volume">第一卷：镜像</span>
+                    <span class="title">第 4 章 异常信号</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <a href="#chapter5" class="chapter-link">
+                    <span class="volume">第一卷：镜像</span>
+                    <span class="title">第 5 章 追捕开始</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <!-- 第二卷 -->
+                <a href="#chapter6" class="chapter-link">
+                    <span class="volume">第二卷：边界</span>
+                    <span class="title">第 6 章 被扫描的人</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <a href="#chapter7" class="chapter-link">
+                    <span class="volume">第二卷：边界</span>
+                    <span class="title">第 7 章 虚拟对话</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <a href="#chapter8" class="chapter-link">
+                    <span class="volume">第二卷：边界</span>
+                    <span class="title">第 8 章 另一个真实</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <a href="#chapter9" class="chapter-link">
+                    <span class="volume">第二卷：边界</span>
+                    <span class="title">第 9 章 真正目的</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <a href="#chapter10" class="chapter-link">
+                    <span class="volume">第二卷：边界</span>
+                    <span class="title">第 10 章 抉择时刻</span>
+                    <span class="status status-done">✅</span>
+                </a>
+                <!-- 第三卷 -->
+                <a href="#chapter11" class="chapter-link">
+                    <span class="volume">第三卷：觉醒</span>
+                    <span class="title">第 11 章 数字革命</span>
+                    <span class="status status-pending">⏳</span>
+                </a>
+                <a href="#chapter12" class="chapter-link">
+                    <span class="volume">第三卷：觉醒</span>
+                    <span class="title">第 12 章 觉醒者</span>
+                    <span class="status status-pending">⏳</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- 阅读区域 - 第 1 章示例 -->
+        <div class="reading-area" id="chapter1">
+            <h2 class="chapter-title">第 1 章 来自逝者的邮件</h2>
+            <div class="chapter-meta">
+                <span>第一卷：镜像</span> · <span>约 3,500 字</span> · <span>阅读时间：10 分钟</span>
+            </div>
+            
+            <div class="chapter-content">
+                <p><strong>2045 年 3 月 15 日 凌晨 2:17</strong><br>
+                <strong>中国贵州 FAST 射电望远镜观测站</strong></p>
+
+                <p>林深揉了揉发胀的太阳穴，屏幕上的脑电波图谱已经看了整整八个小时。</p>
+
+                <p>实验室里只剩下他一个人。窗外，北京的夜色被霓虹灯染成一片暗红色。凌晨两点的城市还在呼吸，只是换了一种频率。</p>
+
+                <p>电脑右下角弹出一个新邮件提示。</p>
+
+                <p>他本来想直接关掉——这个时间不会有工作邮件，大概率是系统推送的垃圾广告。但鬼使神差地，他的鼠标停在了发件人一栏。</p>
+
+                <div class="highlight">
+                    <p>发件人：苏雨 &lt;su.yu.arch@gmail.com&gt;</p>
+                </div>
+
+                <p>林深的手僵住了。</p>
+
+                <p>咖啡杯从指尖滑落，在地板上摔得粉碎。褐色液体溅到他的裤腿上，但他毫无知觉。</p>
+
+                <p>苏雨是他的妻子。</p>
+
+                <p>苏雨已经在一年前的车祸中去世了。</p>
+
+                <p>他盯着那个邮箱地址，足足看了三分钟。是的，没错。这是苏雨生前用的邮箱，他再熟悉不过。他们曾经用这个邮箱互相发送过成千上万封邮件，从初次约会后的感谢，到婚礼邀请函，再到她去世前最后一封未发出的草稿。</p>
+
+                <p>"不可能……"林深喃喃自语。</p>
+
+                <p>他点开邮件。</p>
+
+                <p>主题：我还在</p>
+
+                <p>内容只有三个字：</p>
+
+                <div class="highlight">
+                    <p>找到我</p>
+                </div>
+
+                <p>没有署名，没有其他任何信息。就像她还在世时那样，简洁、直接，带着她特有的那种笃定。</p>
+
+                <p>林深的心脏开始狂跳。他强迫自己冷静下来，检查邮件头信息。发件服务器是 gmail.com，发送时间是凌晨 2:17，就在三分钟前。IP 地址被加密了，看不出来源。</p>
+
+                <p>附件有一个文件，加密的。</p>
+
+                <p>林深的手指在颤抖。他点开附件，系统提示需要密码。</p>
+
+                <p>密码会是什么？</p>
+
+                <p>他试了苏雨的生日，不对。他们的结婚纪念日，不对。她的邮箱登录密码，不对。</p>
+
+                <p>然后他想起了什么。</p>
+
+                <p>那是他们第一次一起去青海湖看星星的夜晚。苏雨指着银河说，如果有一天她不在了，就让林深记住那个坐标——那是她最喜欢的猎户座方向。</p>
+
+                <p>林深输入了那个坐标的数字：05122018。</p>
+
+                <p>文件解开了。</p>
+
+                <p>屏幕上出现了一段波形图。林深一眼就认出来了——这是脑电波数据，而且是他无比熟悉的那种格式。</p>
+
+                <p>三年前，苏雨参加过他的脑机接口实验。那是早期的人体测试，志愿者需要佩戴 EEG 头盔完成一系列认知任务。林深亲自操作设备，记录了苏雨整整三个月的脑电波数据。</p>
+
+                <p>那段数据，此刻就显示在他的屏幕上。</p>
+
+                <p>频率、振幅、波形特征，完全一致。甚至连那些独特的个人特征——苏雨在深度思考时会出现的γ波异常，她放松时的α波模式——都一模一样。</p>
+
+                <p>"这不可能……"林深再次说道。</p>
+
+                <!-- 章节导航 -->
+                <div class="chapter-navigation">
+                    <a href="#" class="nav-btn disabled">← 上一章</a>
+                    <a href="#chapter2" class="nav-btn">下一章 →</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- 更多章节占位符 -->
+        <div class="reading-area" id="chapter2">
+            <h2 class="chapter-title">第 2 章 深维科技</h2>
+            <div class="chapter-meta">
+                <span>第一卷：镜像</span> · <span>约 4,500 字</span> · <span>阅读时间：12 分钟</span>
+            </div>
+            <div class="chapter-content">
+                <p style="text-align: center; color: #888; padding: 50px;">
+                    点击目录跳转到完整章节<br>
+                    （完整内容可在小说文件中查看）
+                </p>
+                <div class="chapter-navigation">
+                    <a href="#chapter1" class="nav-btn">← 上一章</a>
+                    <a href="#chapter3" class="nav-btn">下一章 →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+
+    <script>
+        // 阅读进度条
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progressBar").style.width = scrolled + "%";
+            
+            // 返回顶部按钮
+            const backToTop = document.getElementById("backToTop");
+            if (winScroll > 300) {
+                backToTop.classList.add("visible");
+            } else {
+                backToTop.classList.remove("visible");
+            }
+        };
+
+        // 返回顶部
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // 字体大小调节
+        function setFontSize(size) {
+            const content = document.querySelector('.chapter-content');
+            const buttons = document.querySelectorAll('.control-btn');
+            
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            content.className = 'chapter-content';
+            content.classList.add('font-size-' + size);
+            
+            localStorage.setItem('fontSize', size);
+        }
+
+        // 夜间模式
+        function toggleNightMode() {
+            document.body.classList.toggle('night-mode');
+            const isNight = document.body.classList.contains('night-mode');
+            localStorage.setItem('nightMode', isNight);
+        }
+
+        // 加载用户偏好
+        window.onload = function() {
+            const savedSize = localStorage.getItem('fontSize') || 'md';
+            setFontSize(savedSize);
+            
+            const savedNight = localStorage.getItem('nightMode') === 'true';
+            if (savedNight) {
+                document.body.classList.add('night-mode');
+            }
+        };
+
+        // 章节链接激活
+        document.querySelectorAll('.chapter-link').forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelectorAll('.chapter-link').forEach(l => l.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
