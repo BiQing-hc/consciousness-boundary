@@ -21,9 +21,15 @@
         
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        header p {
-            font-size: 1.2em;
-            opacity: 0.9;
+            background: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
         }
         
         /* 导航菜单 */
@@ -31,7 +37,7 @@
             background: var(--card-bg);
             padding: 15px 30px;
             border-radius: 10px;
-            margin-bottom: 30px;
+            margin: 20px auto 30px;
             box-shadow: 0 4px 6px rgba(0,0,0,0.3);
         }
         
@@ -49,12 +55,6 @@
             background: var(--primary-color);
             color: var(--bg-color);
             text-decoration: none;
-        }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
         }
         
         header {
