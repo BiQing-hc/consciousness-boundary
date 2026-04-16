@@ -21,9 +21,34 @@
         
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        /* 导航菜单 */
+        nav {
+            background: var(--card-bg);
+            padding: 15px 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+        
+        nav a {
+            color: var(--primary-color);
+            text-decoration: none;
+            margin-right: 25px;
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        nav a:hover {
+            background: var(--primary-color);
+            color: var(--bg-color);
+            text-decoration: none;
         }
         
         .container {
@@ -36,7 +61,7 @@
             background: linear-gradient(135deg, var(--secondary-color), var(--primary-color));
             padding: 60px 20px;
             text-align: center;
-            margin-bottom: 40px;
+            margin-bottom: 0;
         }
         
         header h1 {
@@ -195,6 +220,13 @@
         <p>Consciousness Boundary - AI Video Production Project</p>
         <p style="margin-top: 10px; opacity: 0.8;">从小说到视频的自动化全流程生产系统</p>
     </header>
+
+    <nav>
+        <a href="index.html">🏠 首页</a>
+        <a href="characters.html">👥 角色介绍</a>
+        <a href="story.html">📚 故事背景</a>
+        <a href="https://github.com/BiQing-hc/consciousness-boundary" target="_blank">📦 GitHub</a>
+    </nav>
 
     <div class="container">
         <!-- 项目简介 -->
